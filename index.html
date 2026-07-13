@@ -1,815 +1,411 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Miraj Ahmed | Data Analyst</title>
-  <meta content="Miraj Ahmed is a data analyst based in Torino — this is an exhibition of his dashboards, models and experiments." name="description">
-  <meta content="Data Analyst, Power BI, Python, SQL, Tableau" name="keywords">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miraj Ahmed | Data Analyst</title>
+<meta name="description" content="Miraj Ahmed is a data analyst based in Torino — an exhibition of dashboards, models and 2am experiments.">
+<meta name="keywords" content="Data Analyst, Power BI, Python, SQL, Tableau">
 
-  <link href="img/M.webp" rel="icon">
-  <link href="img/logo.png" rel="apple-touch-icon">
+<link href="img/M.webp" rel="icon">
+<link href="img/logo.png" rel="apple-touch-icon">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Apply saved theme before paint to prevent a flash -->
+<script>
+  (function () {
+    var t = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
 
-  <link href="assets/css/home.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <script>
-    (function () {
-      var t = localStorage.getItem("theme") ||
-        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
+<link href="assets/css/home.css" rel="stylesheet">
 </head>
-
 <body>
 
-  <header class="site-header">
+<header class="site-header" id="header">
+  <div class="wrap">
+    <a href="#top" class="logo">Miraj<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#certs">Certifications</a>
+      <a href="#work">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+        <span class="icon-moon">&#9789;</span><span class="icon-sun">&#9728;</span>
+      </button>
+    </nav>
+    <div class="mobile-controls">
+      <button class="theme-toggle" id="themeToggleM" title="Toggle theme" aria-label="Toggle theme">
+        <span class="icon-moon">&#9789;</span><span class="icon-sun">&#9728;</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="#about"><span>01</span>About</a>
+  <a href="#resume"><span>02</span>Resume</a>
+  <a href="#certs"><span>03</span>Certifications</a>
+  <a href="#work"><span>04</span>Projects</a>
+  <a href="#contact"><span>05</span>Contact</a>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="aurora" aria-hidden="true"><b></b><b></b><b></b></div>
     <div class="wrap">
-      <a href="index.html" class="logo">Miraj<span>.</span></a>
-
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#resume">Resume</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#portfolio">Projects</a>
-        <a href="#contact">Contact</a>
-        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-          <span class="icon-moon">&#9789;</span>
-          <span class="icon-sun">&#9728;</span>
-        </button>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <section class="hero" id="top">
-      <div class="wrap">
-
-        <div class="hero-copy">
-          <p class="data-label">data analyst &middot; torino, italy</p>
-
-          <h1>
-            <span class="name-wrap">Miraj Ahmed<span class="dot">.</span>
-            
-            <div class="mascot-wrapper" style="right: -60px; top: -120px;">
-              <span class="kid-say k-late">Ciao! &#128075;</span>
-              <svg class="kid" viewBox="0 0 130 180" width="80" aria-hidden="true">
-                <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-                <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-                <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-                <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-                <path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/>
-                <g class="k-wave">
-                  <path class="ln" d="M80 104 q16 -8 22 -26"/>
-                  <rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/>
-                  <circle class="ln skin" cx="102" cy="76" r="6"/>
-                </g>
-                <circle class="ln skin" cx="62" cy="54" r="34"/>
-                <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-                <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-                <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-                <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-                <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-                <path class="ln smile" d="M54 70 q8 9 16 0"/>
-                <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-              </svg>
-            </div>
-            
-            </span>
-            <svg class="squiggle" viewBox="0 0 320 16" aria-hidden="true">
-              <path d="M4 10 Q 30 2, 56 9 T 108 9 T 160 8 T 212 10 T 264 8 T 316 9" />
-            </svg>
-          </h1>
-
-          <p class="intro">
-            is a <b>data analyst &amp; BI engineer</b>
-             <br> This is an exhibition of my <b>2 am thoughts</b> :D
-          </p>
-
-          <div class="hero-links">
-            <a href="https://www.linkedin.com/in/mirajsym/" target="_blank" rel="noopener" class="chip">
-              <svg viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
-              LinkedIn
-            </a>
-            <a href="https://github.com/mirajSYM02" target="_blank" rel="noopener" class="chip">
-              <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
-              GitHub
-            </a>
-            <a href="https://twitter.com/symanto_" target="_blank" rel="noopener" class="chip">
-              <svg viewBox="0 0 16 16"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
-              Twitter
-            </a>
-          </div>
-
-          <div class="kpis">
-            <div class="kpi">
-              <div class="num"><span data-count="16">0</span><em>+</em></div>
-              <div class="lbl">projects shipped</div>
-            </div>
-            <div class="kpi">
-              <div class="num"><span data-count="6">0</span><em>+</em></div>
-              <div class="lbl">certifications</div>
-            </div>
-            <div class="kpi">
-              <div class="num"><span data-count="7">0</span><em>+</em></div>
-              <div class="lbl">tools mastered</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-panel" aria-hidden="true">
-          <div class="panel-head">
-            <span class="panel-title">insights.pbix - live</span>
-            <span class="dots"><i></i><i></i><i></i></span>
-          </div>
-
-          <div class="bars">
-            <i style="--h:38%"></i>
-            <i style="--h:56%"></i>
-            <i style="--h:44%"></i>
-            <i style="--h:70%"></i>
-            <i style="--h:52%"></i>
-            <i style="--h:84%"></i>
-            <i style="--h:66%"></i>
-            <i style="--h:96%"></i>
-          </div>
-
-          <div class="panel-spark">
-            <svg viewBox="0 0 300 40">
-              <path d="M2 33 L40 28 L75 31 L110 21 L145 25 L180 14 L215 19 L250 9 L296 4" />
-              <circle cx="296" cy="4" r="3.5" />
-            </svg>
-            <span class="delta">going up! &#8599;</span>
-          </div>
-
-          <div class="panel-legend">
-            <span>python</span>
-            <span>sql</span>
-            <span>Power BI</span>
-            <span>ML</span>
-          </div>
-
-          <svg class="kid doodle-boy" viewBox="0 0 130 150" aria-hidden="true">
-            <path class="ln" d="M48 70 Q 36 38 30 8"/><circle class="ln skin" cx="29" cy="6" r="6"/>
-            <path class="ln" d="M82 70 Q 94 38 100 8"/>
-            <rect class="watch" x="94" y="12" width="12" height="7" rx="1.5" transform="rotate(-20 100 15)"/>
-            <circle class="ln skin" cx="101" cy="6" r="6"/>
-            <path class="ln shirt" d="M42 70 q23 -10 46 0 q4 24 -3 42 q-20 9 -37 0 q-6 -18 -6 -42z"/>
-            <path class="ln" d="M52 110 Q 44 126 42 142"/><path class="ln" d="M78 110 Q 86 126 88 142"/>
-            <ellipse class="ln skin" cx="38" cy="144" rx="8" ry="5"/>
-            <ellipse class="ln skin" cx="92" cy="144" rx="8" ry="5"/>
-            <circle class="ln skin" cx="65" cy="50" r="28"/>
-            <path class="ln hair" d="M40 46 q-3 -22 18 -30 q-6 6 -3 12 q8 -12 22 -10 q-5 5 -2 10 q10 -3 16 6 q5 9 1 18 q-6 -12 -18 -14 q4 6 1 10 q-9 -12 -20 -9 q5 5 3 11 q-9 -7 -17 -1 q-1 0 -2 -3z"/>
-            <path class="ln eye-squeeze" d="M52 48 l7 3 l-7 3"/><path class="ln eye-squeeze" d="M78 48 l-7 3 l7 3"/>
-            <circle class="cheek" cx="47" cy="60" r="5"/><circle class="cheek" cx="83" cy="60" r="5"/>
-            <path class="ln smile" d="M57 63 q8 4 14 0"/>
-            <path class="ln sweat s1" d="M40 28 q-3 5 0 7 q3 -2 0 -7"/>
-            <path class="ln sweat s2" d="M90 26 q3 5 0 7 q-3 -2 0 -7"/>
+      <div class="hero-copy">
+        <p class="data-label">data analyst · torino, italy</p>
+        <div class="name-row">
+          <h1>Miraj Ahmed<span class="dot">.</span></h1>
+          <svg class="squiggle" viewBox="0 0 320 16" aria-hidden="true">
+            <path d="M4 10 Q 30 2, 56 9 T 108 9 T 160 8 T 212 10 T 264 8 T 316 9"/>
           </svg>
-          <span class="hand strain-label">so... much... data... &gt;_&lt;</span>
+
+          <div class="mascot hero-mascot" style="right:-58px; top:-40px">
+            <span class="kid-say">Ciao! &#128075;</span>
+            <svg class="kid" viewBox="0 0 130 180" width="62" aria-hidden="true">
+              <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
+              <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
+              <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
+              <path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/>
+              <g class="k-wave">
+                <path class="ln" d="M80 104 q16 -8 22 -26"/>
+                <rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/>
+                <circle class="ln skin" cx="102" cy="76" r="6"/>
+              </g>
+              <circle class="ln skin" cx="62" cy="54" r="34"/>
+              <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
+              <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
+              <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
+              <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
+              <path class="ln smile" d="M54 70 q8 9 16 0"/>
+            </svg>
+          </div>
         </div>
 
-      </div>
-    </section>
+        <p class="intro">is a <b>data analyst &amp; BI engineer</b> who turns messy data into decisions people actually use.
+          <br>This is an exhibition of my <span class="tag-accent">2 am thoughts</span> :D</p>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
-        <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
-        <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
-        <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/mirajsym/" target="_blank" rel="noopener" class="chip">
+            <svg viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>LinkedIn</a>
+          <a href="https://github.com/mirajSYM02" target="_blank" rel="noopener" class="chip">
+            <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>GitHub</a>
+          <a href="https://twitter.com/symanto_" target="_blank" rel="noopener" class="chip">
+            <svg viewBox="0 0 16 16"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>Twitter</a>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><div class="num"><span data-count="16">0</span><em>+</em></div><div class="lbl">projects shipped</div></div>
+          <div class="kpi"><div class="num"><span data-count="6">0</span><em>+</em></div><div class="lbl">certifications</div></div>
+          <div class="kpi"><div class="num"><span data-count="7">0</span><em>+</em></div><div class="lbl">tools mastered</div></div>
+        </div>
+      </div>
+
+      <!-- live insights panel -->
+      <div class="panel" aria-hidden="true">
+        <div class="panel-head">
+          <span class="panel-title">insights.pbix — <b>live</b></span>
+          <span class="panel-dots"><i></i><i></i><i></i></span>
+        </div>
+        <div class="bars">
+          <i style="--h:38%;--d:0s"></i><i style="--h:56%;--d:.06s"></i><i style="--h:44%;--d:.12s"></i>
+          <i style="--h:70%;--d:.18s"></i><i style="--h:52%;--d:.24s"></i><i style="--h:84%;--d:.30s"></i>
+          <i style="--h:66%;--d:.36s"></i><i style="--h:96%;--d:.42s"></i>
+        </div>
+        <div class="spark">
+          <svg viewBox="0 0 300 40" preserveAspectRatio="none">
+            <path d="M2 33 L40 28 L75 31 L110 21 L145 25 L180 14 L215 19 L250 9 L296 4"/>
+            <circle cx="296" cy="4" r="3.5"/>
+          </svg>
+          <span class="delta">going up! &#8599;</span>
+        </div>
+        <div class="legend"><span>python</span><span>sql</span><span>Power BI</span><span>ML</span></div>
+
+        <svg class="kid doodle-boy" viewBox="0 0 130 150" aria-hidden="true">
+          <path class="ln" d="M48 70 Q 36 38 30 8"/><circle class="ln skin" cx="29" cy="6" r="6"/>
+          <path class="ln" d="M82 70 Q 94 38 100 8"/>
+          <rect class="watch" x="94" y="12" width="12" height="7" rx="1.5" transform="rotate(-20 100 15)"/>
+          <circle class="ln skin" cx="101" cy="6" r="6"/>
+          <path class="ln shirt" d="M42 70 q23 -10 46 0 q4 24 -3 42 q-20 9 -37 0 q-6 -18 -6 -42z"/>
+          <path class="ln" d="M52 110 Q 44 126 42 142"/><path class="ln" d="M78 110 Q 86 126 88 142"/>
+          <ellipse class="ln skin" cx="38" cy="144" rx="8" ry="5"/><ellipse class="ln skin" cx="92" cy="144" rx="8" ry="5"/>
+          <circle class="ln skin" cx="65" cy="50" r="28"/>
+          <path class="ln hair" d="M40 46 q-3 -22 18 -30 q-6 6 -3 12 q8 -12 22 -10 q-5 5 -2 10 q10 -3 16 6 q5 9 1 18 q-6 -12 -18 -14 q4 6 1 10 q-9 -12 -20 -9 q5 5 3 11 q-9 -7 -17 -1 q-1 0 -2 -3z"/>
+          <path class="ln eye-squeeze" d="M52 48 l7 3 l-7 3"/><path class="ln eye-squeeze" d="M78 48 l-7 3 l7 3"/>
+          <circle class="cheek" cx="47" cy="60" r="5"/><circle class="cheek" cx="83" cy="60" r="5"/>
+          <path class="ln smile" d="M57 63 q8 4 14 0"/>
+          <path class="ln sweat s1" d="M40 28 q-3 5 0 7 q3 -2 0 -7"/>
+          <path class="ln sweat s2" d="M90 26 q3 5 0 7 q-3 -2 0 -7"/>
+        </svg>
+        <span class="hand strain-label">so... much... data... &gt;_&lt;</span>
       </div>
     </div>
+  </section>
 
-    <section id="about">
-      <div class="wrap">
-        <div class="section-title reveal">
-          <p class="data-label">about - 1 row</p>
-          <h2>About Me</h2>
-        </div>
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
+      <span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Azure</span><span>Fabric</span>
+    </div>
+  </div>
 
-        <div class="about-grid">
-          <div class="about-photo reveal">
-            <img src="img/profile-img.webp" alt="Portrait of Miraj Ahmed">
-            
-            <div class="mascot-wrapper" style="left: -75px; bottom: -15px; z-index: 20;">
-              <span class="kid-say k-late">yep, that's me! not a bug &#128520;</span>
-              <svg class="kid" viewBox="0 0 140 180" width="76" aria-hidden="true">
-                <path class="ln" d="M54 138 L50 158"/><path class="ln" d="M70 138 L74 158"/>
-                <ellipse class="ln skin" cx="48" cy="160" rx="9" ry="6"/>
-                <ellipse class="ln skin" cx="76" cy="160" rx="9" ry="6"/>
-                <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-                <path class="ln" d="M82 104 q 15 -15 25 -30"/>
-                <circle class="ln skin" cx="107" cy="74" r="6"/>
-                <path class="ln" d="M44 104 q -14 8 -13 26"/>
-                <rect class="watch" x="25" y="120" width="12" height="7" rx="1.5" transform="rotate(-15 31 123)"/>
-                <circle class="ln skin" cx="31" cy="132" r="6"/>
-                
-                <circle class="ln skin" cx="62" cy="54" r="34"/>
-                <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-                <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-                <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-                <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-                <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-                <path class="ln smile" d="M54 70 q8 9 16 0"/>
-                <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-              </svg>
-            </div>
-            
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="data-label">about — 1 row</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="img/profile-img.webp" alt="Portrait of Miraj Ahmed" width="480" height="600" loading="lazy">
+          <div class="mascot">
+            <span class="kid-say">yep, that's me! not a bug &#128520;</span>
+            <svg class="kid" viewBox="0 0 130 180" width="70" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/><g class="k-wave"><path class="ln" d="M80 104 q16 -8 22 -26"/><rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/><circle class="ln skin" cx="102" cy="76" r="6"/></g><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
           </div>
-
-          <div class="about-text reveal" data-delay="1">
-
-            <div class="qa-block">
-              <h3><span class="q">Who</span> this?</h3>
-              <p>
-                Hello, I'm <b>Miraj</b> - a <b>data analyst and BI engineer</b> who turns messy data into
-                decisions people can actually use. Currently pursuing a <b>Master's in Computer Engineering</b>
-                (Artificial Intelligence &amp; Data Analytics) at <b>Politecnico di Torino</b> 🟠, after a
-                <b>Bachelor's in Computer Science</b> from the <b>University of Technology Malaysia</b>.
-              </p>
+        </div>
+        <div class="about-text reveal" data-delay="1">
+          <div class="qa">
+            <h3><span class="q">Who</span> this?</h3>
+            <p>Hello, I'm <b>Miraj</b> — a <b>data analyst and BI engineer</b> who turns messy data into decisions
+              people can actually use. Currently pursuing a <b>Master's in Computer Engineering</b> (AI &amp; Data
+              Analytics) at <b>Politecnico di Torino</b> 🟠, after a <b>Bachelor's in Computer Science</b> from
+              <b>UTM Malaysia</b>.</p>
+          </div>
+          <div class="qa">
+            <h3><span class="q">What</span> I use?</h3>
+            <div class="skills">
+              <span class="skill">Python</span><span class="skill">SQL</span><span class="skill">Power BI</span>
+              <span class="skill">Excel</span><span class="skill">Tableau</span><span class="skill">Azure</span>
+              <span class="skill">Microsoft Fabric</span>
             </div>
-
-            <div class="qa-block">
-              <h3><span class="q">What</span> I use?</h3>
-              <div class="skills">
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">SQL</span>
-                <span class="skill-tag">Power BI</span>
-                <span class="skill-tag">Excel</span>
-                <span class="skill-tag">Tableau</span>
-                <span class="skill-tag">Microsoft Azure</span>
-                <span class="skill-tag">Microsoft Fabric</span>
-              </div>
-            </div>
-
-            <div class="qa-block">
-              <h3><span class="q">How</span> good?</h3>
-              <p>
-                Six verified certifications (five from <b>Microsoft</b>, one from <b>DataCamp</b>), a <b>Dean's
-                List</b> bachelor's, and an <b>A+</b> final year project - the
-                <b>"Save Me" Accident Alert System</b>. Studying across three countries taught me to adapt fast.
-                If my work looks interesting, scroll down and judge for yourself :D
-              </p>
-            </div>
-
+          </div>
+          <div class="qa">
+            <h3><span class="q">How</span> good?</h3>
+            <p>Six verified certifications (five <b>Microsoft</b>, one <b>DataCamp</b>), a <b>Dean's List</b>
+              bachelor's, and an <b>A+</b> final year project — the <b>"Save Me" Accident Alert System</b>.
+              Studying across three countries taught me to adapt fast. Scroll down and judge for yourself :D</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="resume">
-      <div class="wrap">
-        <div class="section-title reveal">
-          <p class="data-label">resume - 5 entries</p>
-          <h2>Resume</h2>
-          <p>My academic journey and professional milestones.</p>
-          
-          <div class="mascot-wrapper" style="right: 20px; bottom: 0px;">
-            <span class="kid-say k-late">hire me? I make data look good &#128526;</span>
-            <svg class="kid" viewBox="0 0 130 180" width="96" aria-hidden="true">
-              <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-              <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-              <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-              <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-              <path class="ln" d="M44 104 q-14 8 -13 26"/><circle class="ln skin" cx="31" cy="132" r="6"/>
-              <path class="ln" d="M80 104 q14 8 13 26"/>
-              <rect class="watch" x="87" y="118" width="12" height="7" rx="1.5" transform="rotate(-15 93 121)"/>
-              <circle class="ln skin" cx="93" cy="132" r="6"/>
-              
-              <circle class="ln skin" cx="62" cy="54" r="34"/>
-              <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-              <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-              <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-              <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-              <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-              <path class="ln smile" d="M54 70 q8 9 16 0"/>
-              <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-            </svg>
-          </div>
-          
-        </div>
-
-        <div class="resume-grid">
-
-          <div class="resume-col reveal">
-            <h3>Education</h3>
-
-            <div class="resume-item">
-              <h4>Master of Science in Computer Engineering</h4>
-              <span class="when">Present</span>
-              <span class="where">Politecnico di Torino, Italy</span>
-              <p>Specialization: <strong>Artificial Intelligence &amp; Data Analytics</strong></p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Bachelor of Computer Science (Software Engineering)</h4>
-              <span class="when">2017 &ndash; 2021</span>
-              <span class="where">Universiti Teknologi Malaysia</span>
-              <p>Dean's List Recipient. Obtained <strong>A+</strong> in Final Year Project.<br>
-                GPA: <strong>3.57, 3.61, 4.00, 3.62</strong> (Final 4 Semesters).</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Higher Secondary Certificate (HSC)</h4>
-              <span class="when">2013 &ndash; 2014</span>
-              <span class="where">Govt. Science College, Dhaka</span>
-              <p>Graduated with A+ in all science subjects.</p>
-            </div>
-          </div>
-
-          <div class="resume-col reveal" data-delay="1">
-            <h3>Professional Experience</h3>
-
-            <div class="resume-item">
-              <h4>Operations Support (Supply Chain Analysis)</h4>
-              <span class="when">Nov 2023 &ndash; Dec 2024</span>
-              <span class="where">Raihan Enterprise, Bangladesh</span>
-              <ul>
-                <li>Assisted in managing inventory and delivery distribution of mineral water and salt.</li>
-                <li>Helped supervisor with vendor communications and logistics coordination.</li>
-                <li>Maintained records of sales, stock, and shipments to support smooth daily operations.</li>
-              </ul>
-              <a href="img/portfolio/exp.webp" class="doc-link preview-link" title="Raihan Enterprise Experience Certificate">&#128196; View NOC</a>
-            </div>
-
-            <div class="resume-item">
-              <h4>Data Analyst (Intern)</h4>
-              <span class="when">Oct 2020 &ndash; Feb 2021</span>
-              <span class="where">UTM Big Data Centre</span>
-              <ul>
-                <li>Collaborated to research "The impact of education on employment in Malaysia".</li>
-                <li>Cleaned and preprocessed complex datasets ensuring high accuracy.</li>
-                <li>Built interactive visual reports and derived trends using <strong>Power BI</strong>.</li>
-                <li>Authored a comprehensive report summarizing findings for stakeholders.</li>
-              </ul>
-              <a href="img/portfolio/internship_certificate.webp" class="doc-link preview-link" title="Internship Certificate">&#128196; View Certificate</a>
-            </div>
-          </div>
-
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="data-label">resume — 5 entries</p>
+        <h2>Resume</h2>
+        <p>My academic journey and professional milestones.</p>
+        <div class="mascot section-mascot">
+          <span class="kid-say">hire me? I make data look good &#128526;</span>
+          <svg class="kid" viewBox="0 0 130 180" width="80" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><path class="ln" d="M44 104 q-14 8 -13 26"/><circle class="ln skin" cx="31" cy="132" r="6"/><path class="ln" d="M80 104 q14 8 13 26"/><rect class="watch" x="87" y="118" width="12" height="7" rx="1.5" transform="rotate(-15 93 121)"/><circle class="ln skin" cx="93" cy="132" r="6"/><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
         </div>
       </div>
-    </section>
 
-    <section id="certifications">
-      <div class="wrap">
-        <div class="section-title reveal">
-          <p class="data-label">certifications - 6 verified</p>
-          <h2>Certifications</h2>
-          <p>Verified credentials - click any to inspect, they're real :D</p>
-          
-          <div class="mascot-wrapper" style="right: 20px; bottom: 0px;">
-            <span class="kid-say k-late">my shiny badges! &#127941;</span>
-            <svg class="kid" viewBox="0 0 130 180" width="90" aria-hidden="true">
-              <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-              <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-              <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-              <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-              <rect class="ln env" x="30" y="100" width="40" height="30" rx="2"/>
-              <path class="ln" d="M30 102 L50 114 L70 102"/>
-              <path class="ln" d="M44 104 q-6 4 -4 10"/><circle class="ln skin" cx="40" cy="116" r="5"/>
-              <path class="ln" d="M80 104 q-6 6 -10 8"/>
-              <rect class="watch" x="72" y="106" width="10" height="6" rx="1.5" transform="rotate(-30 77 109)"/>
-              <circle class="ln skin" cx="70" cy="114" r="5"/>
-              
-              <circle class="ln skin" cx="62" cy="54" r="34"/>
-              <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-              <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-              <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-              <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-              <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-              <path class="ln smile" d="M54 70 q8 9 16 0"/>
-              <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-            </svg>
+      <div class="resume-grid">
+        <div class="resume-col reveal">
+          <h3>Education</h3>
+          <div class="resume-item">
+            <h4>Master of Science in Computer Engineering</h4>
+            <span class="when">Present</span>
+            <span class="where">Politecnico di Torino, Italy</span>
+            <p>Specialization: <strong>Artificial Intelligence &amp; Data Analytics</strong></p>
           </div>
-          
+          <div class="resume-item">
+            <h4>Bachelor of Computer Science (Software Engineering)</h4>
+            <span class="when">2017 &ndash; 2021</span>
+            <span class="where">Universiti Teknologi Malaysia</span>
+            <p>Dean's List Recipient. Obtained <strong>A+</strong> in Final Year Project.<br>
+              GPA: <strong>3.57, 3.61, 4.00, 3.62</strong> (Final 4 Semesters).</p>
+          </div>
+          <div class="resume-item">
+            <h4>Higher Secondary Certificate (HSC)</h4>
+            <span class="when">2013 &ndash; 2014</span>
+            <span class="where">Govt. Science College, Dhaka</span>
+            <p>Graduated with A+ in all science subjects.</p>
+          </div>
         </div>
 
-        <div class="card-grid">
-
-          <div class="card reveal">
-            <a href="img/portfolio/datacamp.webp" class="card-link preview-link" title="DataCamp Certificate"
-              aria-label="View DataCamp certificate"></a>
-            <div class="thumb"><img src="img/portfolio/datacamp.webp" alt="DataCamp Data Scientist certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">DataCamp Certified</span>
-              <h4>Data Scientist</h4>
-            </div>
+        <div class="resume-col reveal" data-delay="1">
+          <h3>Professional Experience</h3>
+          <div class="resume-item">
+            <h4>Operations Support (Supply Chain Analysis)</h4>
+            <span class="when">Nov 2023 &ndash; Dec 2024</span>
+            <span class="where">Raihan Enterprise, Bangladesh</span>
+            <ul>
+              <li>Assisted in managing inventory and delivery distribution of mineral water and salt.</li>
+              <li>Helped supervisor with vendor communications and logistics coordination.</li>
+              <li>Maintained records of sales, stock, and shipments to support smooth daily operations.</li>
+            </ul>
+            <a href="img/portfolio/exp.webp" class="doc-link preview-link" title="Raihan Enterprise Experience Certificate">&#128196; View NOC</a>
           </div>
-
-          <div class="card reveal" data-delay="1">
-            <a href="img/portfolio/AI-102.webp" class="card-link preview-link" title="AI-102"
-              aria-label="View AI-102 certificate"></a>
-            <div class="thumb"><img src="img/portfolio/AI-102.webp" alt="Azure AI Engineer AI-102 certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Microsoft Certified</span>
-              <h4>Azure AI Engineer (AI-102)</h4>
-            </div>
+          <div class="resume-item">
+            <h4>Data Analyst (Intern)</h4>
+            <span class="when">Oct 2020 &ndash; Feb 2021</span>
+            <span class="where">UTM Big Data Centre</span>
+            <ul>
+              <li>Collaborated to research "The impact of education on employment in Malaysia".</li>
+              <li>Cleaned and preprocessed complex datasets ensuring high accuracy.</li>
+              <li>Built interactive visual reports and derived trends using <strong>Power BI</strong>.</li>
+              <li>Authored a comprehensive report summarizing findings for stakeholders.</li>
+            </ul>
+            <a href="img/portfolio/internship_certificate.webp" class="doc-link preview-link" title="Internship Certificate">&#128196; View Certificate</a>
           </div>
-
-          <div class="card reveal" data-delay="2">
-            <a href="img/portfolio/DP-100.webp" class="card-link preview-link" title="DP-100"
-              aria-label="View DP-100 certificate"></a>
-            <div class="thumb"><img src="img/portfolio/DP-100.webp" alt="Azure Data Scientist DP-100 certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Microsoft Certified</span>
-              <h4>Azure Data Scientist (DP-100)</h4>
-            </div>
-          </div>
-
-          <div class="card reveal">
-            <a href="img/portfolio/PL-300.webp" class="card-link preview-link" title="PL-300"
-              aria-label="View PL-300 certificate"></a>
-            <div class="thumb"><img src="img/portfolio/PL-300.webp" alt="Power BI Analyst PL-300 certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Microsoft Certified</span>
-              <h4>Power BI Analyst (PL-300)</h4>
-            </div>
-          </div>
-
-          <div class="card reveal" data-delay="1">
-            <a href="img/portfolio/DP-700.webp" class="card-link preview-link" title="DP-700"
-              aria-label="View DP-700 certificate"></a>
-            <div class="thumb"><img src="img/portfolio/DP-700.webp" alt="Fabric Data Engineer DP-700 certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Microsoft Certified</span>
-              <h4>Fabric Data Engineer (DP-700)</h4>
-            </div>
-          </div>
-
-          <div class="card reveal" data-delay="2">
-            <a href="img/portfolio/DP-600.webp" class="card-link preview-link" title="DP-600"
-              aria-label="View DP-600 certificate"></a>
-            <div class="thumb"><img src="img/portfolio/DP-600.webp" alt="Fabric Analytics DP-600 certificate" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Microsoft Certified</span>
-              <h4>Fabric Analytics (DP-600)</h4>
-            </div>
-          </div>
-
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="portfolio">
-      <div class="wrap">
-        <div class="section-title reveal">
-          <p class="data-label">projects - 16 rows</p>
-          <h2>Projects</h2>
-          <p>Selected works in Data Science, Analysis &amp; Machine Learning. Pick a wall:</p>
-          
-          <div class="mascot-wrapper" style="right: 20px; bottom: 0px;">
-            <span class="kid-say k-late">my 2AM creations! &#128293;</span>
-            <svg class="kid" viewBox="0 0 140 180" width="90" aria-hidden="true">
-              <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-              <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-              <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-              <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-              
-              <path class="ln" d="M82 104 q16 -4 24 4"/>
-              <rect class="watch" x="96" y="102" width="12" height="7" rx="1.5" transform="rotate(-5 102 105)"/>
-              <circle class="ln skin" cx="106" cy="110" r="6"/>
-              <path class="ln" d="M44 104 q-14 8 -13 24"/><circle class="ln skin" cx="31" cy="130" r="6"/>
-              <rect class="watch" x="25" y="118" width="12" height="7" rx="1.5" transform="rotate(-15 31 121)"/>
-              
-              <circle class="ln skin" cx="62" cy="54" r="34"/>
-              
-              <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-              
-              <path class="ln hat" d="M36 34 q 26 -24 52 0" fill="#e8dfce" stroke="#1a1a1a" stroke-width="3.2"/>
-              <path class="ln hat" d="M22 38 q 40 -15 80 0" fill="#e8dfce" stroke="#1a1a1a" stroke-width="3.2" stroke-linecap="round"/>
-              
-              <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-              <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-              <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-              <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-              <path class="ln smile" d="M54 70 q8 9 16 0"/>
-              <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-            </svg>
-          </div>
-          
-        </div>
-
-        <div class="filters reveal" id="filters" role="group" aria-label="Filter projects">
-          <button class="active" data-filter="all">All</button>
-          <button data-filter="academic">Academic</button>
-          <button data-filter="python">AI/ML</button>
-          <button data-filter="tableau">Tableau</button>
-          <button data-filter="powerbi">Power BI</button>
-        </div>
-
-        <div class="card-grid" id="projectGrid">
-
-          <div class="card project-item reveal" data-cat="academic">
-            <a href="fyp.html" target="_blank" class="card-link" aria-label="Accident Notification System case study"></a>
-            <div class="thumb"><img src="img/portfolio/fyp_cover.webp" alt="Accident Notification System" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Academic</span>
-              <h4>Accident Notification System</h4>
-              <p class="sub">Final Year Project (Academic)</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="powerbi" data-delay="1">
-            <a href="internship.html" target="_blank" class="card-link" aria-label="Education Impact Analysis case study"></a>
-            <div class="thumb"><img src="img/portfolio/internship_cover.webp" alt="Education Impact Analysis" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Power BI</span>
-              <h4>Education Impact Analysis</h4>
-              <p class="sub">Internship Project</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python" data-delay="2">
-            <a href="https://colab.research.google.com/drive/1LJVhKhEURppX0q6lu1ScFajFdnImXv4M?usp=sharing"
-              target="_blank" rel="noopener" class="card-link" aria-label="Vision Transformer notebook"></a>
-            <div class="thumb"><img src="img/portfolio/vit_project.webp" alt="Vision Transformer project" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>Vision Transformer (ViT)</h4>
-              <p class="sub">Image Classification from scratch</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python">
-            <a href="https://www.datacamp.com/datalab/w/d299df23-ccb3-4604-b282-6e2dfb450924/edit" target="_blank"
-              rel="noopener" class="card-link" aria-label="Recipe Engagement Prediction notebook"></a>
-            <div class="thumb"><img src="img/portfolio/recipe_site.webp" alt="Recipe Engagement Prediction" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>Recipe Engagement Prediction</h4>
-              <p class="sub">Machine Learning Model</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python" data-delay="1">
-            <a href="bcg_customer_churn.html" target="_blank" class="card-link" aria-label="BCG Customer Churn case study"></a>
-            <div class="thumb"><img src="img/portfolio/bcg_project.webp" alt="BCG Customer Churn Prediction" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>Customer Churn Prediction</h4>
-              <p class="sub">Random Forest (90% Accuracy)</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python" data-delay="2">
-            <a href="ab_testing.html" target="_blank" class="card-link" aria-label="A/B Testing case study"></a>
-            <div class="thumb"><img src="img/portfolio/ab_testing_cover.webp" alt="A/B Testing project" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>AB Testing</h4>
-              <p class="sub">Website Theme Engagement</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="tableau">
-            <a href="datacamp.html" target="_blank" class="card-link" aria-label="Churn Analysis case study"></a>
-            <div class="thumb"><img src="img/portfolio/datacamp_cover.webp" alt="Churn Analysis Tableau case study" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Tableau</span>
-              <h4>Churn Analysis</h4>
-              <p class="sub">DataCamp Case Study</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="powerbi" data-delay="1">
-            <a href="weather_dashboard.html" target="_blank" class="card-link" aria-label="Weather Dashboard case study"></a>
-            <div class="thumb"><img src="img/portfolio/weather_dashboard_cover.webp" alt="Weather Dashboard" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Power BI</span>
-              <h4>Weather Dashboard</h4>
-              <p class="sub">Real-Time Power BI</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="powerbi" data-delay="2">
-            <a href="fitness_dashboard.html" target="_blank" class="card-link" aria-label="Fitness Analytics case study"></a>
-            <div class="thumb"><img src="img/portfolio/fitness_dashboard.webp" alt="Fitness Analytics dashboard" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Power BI</span>
-              <h4>Fitness Analytics</h4>
-              <p class="sub">Dashboard &amp; Calculator</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="tableau">
-            <a href="kpmg.html" target="_blank" class="card-link" aria-label="KPMG Demographic Analysis case study"></a>
-            <div class="thumb"><img src="img/portfolio/kpmg_cover.webp" alt="KPMG Demographic Analysis" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Tableau</span>
-              <h4>Demographic Analysis</h4>
-              <p class="sub">KPMG Virtual Internship</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python" data-delay="1">
-            <a href="british_airways.html" target="_blank" class="card-link" aria-label="British Airways case study"></a>
-            <div class="thumb"><img src="img/portfolio/british_airways_cover.webp" alt="British Airways Buying Behavior Prediction" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>Buying Behavior Prediction</h4>
-              <p class="sub">British Airways Internship</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="tableau" data-delay="2">
-            <a href="jpmorgan.html" target="_blank" class="card-link" aria-label="JPMorgan Chase case study"></a>
-            <div class="thumb"><img src="img/portfolio/jpmorgan_cover.webp" alt="JPMorgan Sales and Demographic analysis" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Tableau</span>
-              <h4>Sales &amp; Demographic</h4>
-              <p class="sub">JPMorgan Chase Internship</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="powerbi">
-            <a href="fitness_tracker.html" target="_blank" class="card-link" aria-label="Fitness Tracker App case study"></a>
-            <div class="thumb"><img src="img/portfolio/app_cover.webp" alt="Fitness Tracker App dashboard" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Power BI</span>
-              <h4>Fitness Tracker App</h4>
-              <p class="sub">Power BI Dashboard</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python" data-delay="1">
-            <a href="attrition.html" target="_blank" class="card-link" aria-label="Employee Attrition case study"></a>
-            <div class="thumb"><img src="img/portfolio/google_cover.webp" alt="Employee Attrition prediction" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>Employee Attrition</h4>
-              <p class="sub">Google Capstone Project</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="tableau" data-delay="2">
-            <a href="accenture.html" target="_blank" class="card-link" aria-label="Accenture User Engagement case study"></a>
-            <div class="thumb"><img src="img/portfolio/accenture_cover.webp" alt="Accenture User Engagement analysis" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">Tableau</span>
-              <h4>User Engagement</h4>
-              <p class="sub">Accenture Internship</p>
-            </div>
-          </div>
-
-          <div class="card project-item reveal" data-cat="python">
-            <a href="imdb.html" target="_blank" class="card-link" aria-label="IMDB EDA case study"></a>
-            <div class="thumb"><img src="img/portfolio/imdb__cover.webp" alt="IMDB exploratory data analysis" loading="lazy"></div>
-            <div class="body">
-              <span class="tag">AI/ML</span>
-              <h4>IMDB EDA</h4>
-              <p class="sub">Exploratory Data Analysis</p>
-            </div>
-          </div>
-
+  <!-- CERTIFICATIONS -->
+  <section id="certs">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="data-label">certifications — 6 verified</p>
+        <h2>Certifications</h2>
+        <p>Verified credentials — click any to inspect. Earned by building, not cramming.</p>
+        <div class="mascot section-mascot">
+          <span class="kid-say">my shiny badges! &#127941;</span>
+          <svg class="kid" viewBox="0 0 130 180" width="80" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/><g class="k-wave"><path class="ln" d="M80 104 q16 -8 22 -26"/><rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/><circle class="ln skin" cx="102" cy="76" r="6"/></g><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
         </div>
       </div>
-    </section>
+      <div class="grid">
+        <div class="card reveal"><div class="thumb a1"><img src="img/portfolio/datacamp.webp" alt="DataCamp Data Scientist certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">DataCamp Certified</span><h4>Data Scientist</h4><p class="sub">Professional certification</p></div><a href="img/portfolio/datacamp.webp" class="go preview-link" title="DataCamp Certificate" aria-label="View DataCamp certificate"></a></div>
+        <div class="card reveal" data-delay="1"><div class="thumb a2"><img src="img/portfolio/AI-102.webp" alt="Azure AI Engineer AI-102 certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Microsoft Certified</span><h4>Azure AI Engineer</h4><p class="sub">AI-102</p></div><a href="img/portfolio/AI-102.webp" class="go preview-link" title="AI-102 Certificate" aria-label="View AI-102 certificate"></a></div>
+        <div class="card reveal" data-delay="2"><div class="thumb a3"><img src="img/portfolio/DP-100.webp" alt="Azure Data Scientist DP-100 certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Microsoft Certified</span><h4>Azure Data Scientist</h4><p class="sub">DP-100</p></div><a href="img/portfolio/DP-100.webp" class="go preview-link" title="DP-100 Certificate" aria-label="View DP-100 certificate"></a></div>
+        <div class="card reveal"><div class="thumb a4"><img src="img/portfolio/PL-300.webp" alt="Power BI Analyst PL-300 certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Microsoft Certified</span><h4>Power BI Analyst</h4><p class="sub">PL-300</p></div><a href="img/portfolio/PL-300.webp" class="go preview-link" title="PL-300 Certificate" aria-label="View PL-300 certificate"></a></div>
+        <div class="card reveal" data-delay="1"><div class="thumb a5"><img src="img/portfolio/DP-700.webp" alt="Fabric Data Engineer DP-700 certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Microsoft Certified</span><h4>Fabric Data Engineer</h4><p class="sub">DP-700</p></div><a href="img/portfolio/DP-700.webp" class="go preview-link" title="DP-700 Certificate" aria-label="View DP-700 certificate"></a></div>
+        <div class="card reveal" data-delay="2"><div class="thumb a1"><img src="img/portfolio/DP-600.webp" alt="Fabric Analytics DP-600 certificate" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Microsoft Certified</span><h4>Fabric Analytics</h4><p class="sub">DP-600</p></div><a href="img/portfolio/DP-600.webp" class="go preview-link" title="DP-600 Certificate" aria-label="View DP-600 certificate"></a></div>
+      </div>
+    </div>
+  </section>
 
-    <section id="contact">
-      <div class="wrap">
-        <div class="section-title reveal">
-          <p class="data-label">contact - always open</p>
-          <h2>Contact</h2>
-          <p>Let's discuss your data needs.</p>
-          
-          <div class="mascot-wrapper" style="right: 20px; bottom: 0px;">
-            <span class="kid-say k-late">slide into my inbox! &#128233; I don't bite.. much</span>
-            <svg class="kid" viewBox="0 0 130 180" width="96" aria-hidden="true">
-              <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-              <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-              <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-              <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-              <rect class="ln env" x="38" y="106" width="48" height="34" rx="4"/>
-              <path class="ln" d="M38 108 L62 126 L86 108"/>
-              <path class="ln" d="M44 104 q-8 6 -6 12"/><circle class="ln skin" cx="38" cy="118" r="5.5"/>
-              <path class="ln" d="M80 104 q8 6 6 12"/>
-              <rect class="watch" x="81" y="109" width="10" height="6" rx="1.5" transform="rotate(-30 86 112)"/>
-              <circle class="ln skin" cx="86" cy="118" r="5.5"/>
-              
-              <circle class="ln skin" cx="62" cy="54" r="34"/>
-              <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-              <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-              <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-              <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-              <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-              <path class="ln smile" d="M54 70 q8 9 16 0"/>
-              <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-            </svg>
-          </div>
-          
+  <!-- PROJECTS -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="data-label">projects — 16 rows</p>
+        <h2>Projects</h2>
+        <p>Selected works in Data Science, Analysis &amp; Machine Learning. Pick a wall:</p>
+        <div class="mascot section-mascot">
+          <span class="kid-say">my 2AM creations! &#128293;</span>
+          <svg class="kid" viewBox="0 0 130 180" width="80" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/><g class="k-wave"><path class="ln" d="M80 104 q16 -8 22 -26"/><rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/><circle class="ln skin" cx="102" cy="76" r="6"/></g><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
         </div>
+      </div>
 
-        <div class="contact-info">
-          <div class="info-card reveal">
-            <div class="glyph">&#128205;</div>
-            <h3>Location</h3>
-            <p>Torino, Italy</p>
-          </div>
-          <div class="info-card reveal" data-delay="1">
-            <div class="glyph">&#128222;</div>
-            <h3>Call</h3>
-            <p>+8801677266724</p>
-          </div>
-          <div class="info-card reveal" data-delay="2">
-            <div class="glyph">&#9993;</div>
-            <h3>Email</h3>
-            <p>miraj.ahmed.works@gmail.com</p>
-          </div>
+      <div class="filters" id="filters">
+        <button class="active" data-filter="all">All <span class="count"></span></button>
+        <button data-filter="academic">Academic <span class="count"></span></button>
+        <button data-filter="python">AI/ML <span class="count"></span></button>
+        <button data-filter="tableau">Tableau <span class="count"></span></button>
+        <button data-filter="powerbi">Power BI <span class="count"></span></button>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <div class="card project-item reveal" data-cat="academic"><div class="thumb a1"><img src="img/portfolio/fyp_cover.webp" alt="Accident Notification System" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Academic</span><h4>Accident Notification System</h4><p class="sub">Final Year Project · A+</p></div><a href="fyp.html" target="_blank" class="go" aria-label="Accident Notification System case study"></a></div>
+        <div class="card project-item reveal" data-cat="powerbi" data-delay="1"><div class="thumb a4"><img src="img/portfolio/internship_cover.webp" alt="Education Impact Analysis" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Power BI</span><h4>Education Impact Analysis</h4><p class="sub">UTM Internship · featured</p></div><a href="internship.html" target="_blank" class="go" aria-label="Education Impact Analysis case study"></a></div>
+        <div class="card project-item reveal" data-cat="python" data-delay="2"><div class="thumb a2"><img src="img/portfolio/vit_project.webp" alt="Vision Transformer project" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>Vision Transformer (ViT)</h4><p class="sub">Image classification from scratch</p></div><a href="https://colab.research.google.com/drive/1LJVhKhEURppX0q6lu1ScFajFdnImXv4M?usp=sharing" target="_blank" rel="noopener" class="go" aria-label="Vision Transformer notebook"></a></div>
+        <div class="card project-item reveal" data-cat="python"><div class="thumb a5"><img src="img/portfolio/recipe_site.webp" alt="Recipe Engagement Prediction" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>Recipe Engagement Prediction</h4><p class="sub">Machine learning model</p></div><a href="https://www.datacamp.com/datalab/w/d299df23-ccb3-4604-b282-6e2dfb450924/edit" target="_blank" rel="noopener" class="go" aria-label="Recipe Engagement Prediction notebook"></a></div>
+        <div class="card project-item reveal" data-cat="python" data-delay="1"><div class="thumb a3"><img src="img/portfolio/bcg_project.webp" alt="BCG Customer Churn Prediction" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>Customer Churn Prediction</h4><p class="sub">Random Forest · 90% acc</p></div><a href="bcg_customer_churn.html" target="_blank" class="go" aria-label="BCG Customer Churn case study"></a></div>
+        <div class="card project-item reveal" data-cat="python" data-delay="2"><div class="thumb a1"><img src="img/portfolio/ab_testing_cover.webp" alt="A/B Testing project" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>A/B Testing</h4><p class="sub">Bonferroni correction</p></div><a href="ab_testing.html" target="_blank" class="go" aria-label="A/B Testing case study"></a></div>
+        <div class="card project-item reveal" data-cat="tableau"><div class="thumb a2"><img src="img/portfolio/datacamp_cover.webp" alt="Churn Analysis Tableau case study" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Tableau</span><h4>Churn Analysis</h4><p class="sub">Databel case study</p></div><a href="datacamp.html" target="_blank" class="go" aria-label="Churn Analysis case study"></a></div>
+        <div class="card project-item reveal" data-cat="powerbi" data-delay="1"><div class="thumb a3"><img src="img/portfolio/weather_dashboard_cover.webp" alt="Weather Dashboard" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Power BI</span><h4>Weather Dashboard</h4><p class="sub">Real-time API sync</p></div><a href="weather_dashboard.html" target="_blank" class="go" aria-label="Weather Dashboard case study"></a></div>
+        <div class="card project-item reveal" data-cat="powerbi" data-delay="2"><div class="thumb a4"><img src="img/portfolio/fitness_dashboard.webp" alt="Fitness Analytics dashboard" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Power BI</span><h4>Fitness Analytics</h4><p class="sub">Multi-fact DAX model</p></div><a href="fitness_dashboard.html" target="_blank" class="go" aria-label="Fitness Analytics case study"></a></div>
+        <div class="card project-item reveal" data-cat="tableau"><div class="thumb a5"><img src="img/portfolio/kpmg_cover.webp" alt="KPMG Demographic Analysis" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Tableau</span><h4>Demographic Analysis</h4><p class="sub">KPMG virtual internship</p></div><a href="kpmg.html" target="_blank" class="go" aria-label="KPMG Demographic Analysis case study"></a></div>
+        <div class="card project-item reveal" data-cat="python" data-delay="1"><div class="thumb a2"><img src="img/portfolio/british_airways_cover.webp" alt="British Airways Buying Behavior Prediction" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>Buying Behavior Prediction</h4><p class="sub">British Airways · NLP</p></div><a href="british_airways.html" target="_blank" class="go" aria-label="British Airways case study"></a></div>
+        <div class="card project-item reveal" data-cat="tableau" data-delay="2"><div class="thumb a1"><img src="img/portfolio/jpmorgan_cover.webp" alt="JPMorgan Sales and Demographic analysis" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Tableau</span><h4>Sales &amp; Demographic</h4><p class="sub">JPMorgan Chase</p></div><a href="jpmorgan.html" target="_blank" class="go" aria-label="JPMorgan Chase case study"></a></div>
+        <div class="card project-item reveal" data-cat="powerbi"><div class="thumb a3"><img src="img/portfolio/app_cover.webp" alt="Fitness Tracker App dashboard" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Power BI</span><h4>Fitness Tracker App</h4><p class="sub">Health metrics dashboard</p></div><a href="fitness_tracker.html" target="_blank" class="go" aria-label="Fitness Tracker App case study"></a></div>
+        <div class="card project-item reveal" data-cat="python" data-delay="1"><div class="thumb a4"><img src="img/portfolio/google_cover.webp" alt="Employee Attrition prediction" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>Employee Attrition</h4><p class="sub">Google Capstone · 98.5%</p></div><a href="attrition.html" target="_blank" class="go" aria-label="Employee Attrition case study"></a></div>
+        <div class="card project-item reveal" data-cat="tableau" data-delay="2"><div class="thumb a5"><img src="img/portfolio/accenture_cover.webp" alt="Accenture User Engagement analysis" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">Tableau</span><h4>User Engagement</h4><p class="sub">Accenture simulation</p></div><a href="accenture.html" target="_blank" class="go" aria-label="Accenture User Engagement case study"></a></div>
+        <div class="card project-item reveal" data-cat="python"><div class="thumb a2"><img src="img/portfolio/imdb__cover.webp" alt="IMDb exploratory data analysis" loading="lazy" width="400" height="250"></div><div class="body"><span class="tag">AI/ML</span><h4>IMDb Top 250 EDA</h4><p class="sub">Exploratory analysis</p></div><a href="imdb.html" target="_blank" class="go" aria-label="IMDB EDA case study"></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="data-label">contact — always open</p>
+        <h2>Let's talk data</h2>
+        <p>Got a dataset that needs a story? Slide into my inbox — I don't bite.. much.</p>
+        <div class="mascot section-mascot">
+          <span class="kid-say">slide into my inbox! &#128233;</span>
+          <svg class="kid" viewBox="0 0 130 180" width="80" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><rect class="ln env" x="38" y="106" width="48" height="34" rx="4" style="fill:#fff;stroke:#1a1a1a"/><path class="ln" d="M38 108 L62 126 L86 108"/><path class="ln" d="M44 104 q-8 6 -6 12"/><circle class="ln skin" cx="38" cy="118" r="5.5"/><path class="ln" d="M80 104 q8 6 6 12"/><rect class="watch" x="81" y="109" width="10" height="6" rx="1.5" transform="rotate(-30 86 112)"/><circle class="ln skin" cx="86" cy="118" r="5.5"/><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
         </div>
-
-        <form class="contact-form reveal" id="contactForm">
-          <input type="text" name="name" placeholder="Your Name" required>
-          <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      <div class="contact-grid">
+        <div class="info reveal">
+          <div class="info-card"><div class="glyph">📍</div><div><h4>Location</h4><p>Torino, Italy</p></div></div>
+          <div class="info-card"><div class="glyph">✉️</div><div><h4>Email</h4><p>miraj.ahmed.works@gmail.com</p></div></div>
+          <div class="info-card"><div class="glyph">📞</div><div><h4>Call</h4><p>+880 1677 266724</p></div></div>
+        </div>
+        <form class="form reveal" data-delay="1" id="contactForm">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
           <input type="text" name="subject" class="full" placeholder="Subject" required>
-          <textarea name="message" class="full" rows="6" placeholder="Message" required></textarea>
-          <button type="submit">Send Message</button>
+          <textarea name="message" class="full" rows="5" placeholder="Message" required></textarea>
+          <button type="submit">Send message</button>
         </form>
       </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p class="big-bye">Ciao ciao...<em>.</em></p>
-
-      <div class="mascot-wrapper" style="right: 25%; top: 10px;">
-        <span class="kid-say k-late">thanks for visiting the exhibition :D</span>
-        <svg class="kid" viewBox="0 0 130 180" width="88" aria-hidden="true">
-          <path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/>
-          <ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/>
-          <ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/>
-          <path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/>
-          <path class="ln" d="M44 104 q-12 8 -13 24"/><circle class="ln skin" cx="31" cy="130" r="6"/>
-          <g class="k-wave">
-            <path class="ln" d="M80 104 q16 -8 22 -26"/>
-            <rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/>
-            <circle class="ln skin" cx="102" cy="76" r="6"/>
-          </g>
-          
-          <circle class="ln skin" cx="62" cy="54" r="34"/>
-          <path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-          <circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/>
-          <circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/>
-          <circle class="glint" cx="49" cy="56" r="1.2"/><circle class="glint" cx="71" cy="56" r="1.2"/>
-          <circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/>
-          <path class="ln smile" d="M54 70 q8 9 16 0"/>
-          <circle class="ln" cx="62" cy="62" r="1.2" style="fill:var(--ink);stroke:none"/>
-        </svg>
-      </div>
-
-      <div class="socials">
-        <a href="https://twitter.com/symanto_" aria-label="Twitter">
-          <svg viewBox="0 0 16 16"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/mirajsym/" aria-label="LinkedIn">
-          <svg viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
-        </a>
-        <a href="https://github.com/mirajSYM02" aria-label="GitHub">
-          <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
-        </a>
-      </div>
-
-      <p>&copy; 2024 <strong>Miraj Ahmed</strong>. All Rights Reserved</p>
-      <p class="mono-sign">built with html + css - 0 dependencies</p>
     </div>
-  </footer>
+  </section>
+</main>
 
-  <a href="#top" class="scroll-top" id="scrollTop" aria-label="Scroll to top">&uarr;</a>
-
-  <div id="imageModal" class="image-modal" role="dialog" aria-modal="true" aria-label="Image preview">
-    <button class="close" aria-label="Close preview">&times;</button>
-    <img id="modalImg" alt="">
-    <div class="caption" id="modalCaption"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="big-bye">Ciao ciao<em>.</em></p>
+    <div class="mascot footer-mascot" style="right:13%; top:12px">
+      <span class="kid-say">thanks for visiting :D</span>
+      <svg class="kid" viewBox="0 0 130 180" width="78" aria-hidden="true"><path class="ln" d="M54 138 L52 158"/><path class="ln" d="M70 138 L72 158"/><ellipse class="ln skin" cx="50" cy="160" rx="9" ry="6"/><ellipse class="ln skin" cx="74" cy="160" rx="9" ry="6"/><path class="ln shirt" d="M40 96 q22 -10 44 0 q5 22 -2 44 q-21 10 -40 0 q-7 -20 -2 -44z"/><path class="ln" d="M44 104 q-14 8 -16 24"/><circle class="ln skin" cx="28" cy="130" r="6"/><g class="k-wave"><path class="ln" d="M80 104 q16 -8 22 -26"/><rect class="watch" x="93" y="80" width="12" height="7" rx="1.5" transform="rotate(-28 99 83)"/><circle class="ln skin" cx="102" cy="76" r="6"/></g><circle class="ln skin" cx="62" cy="54" r="34"/><path class="ln hair" d="M30 48 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/><circle class="eye" cx="51" cy="54" r="5.5"/><circle class="eye" cx="73" cy="54" r="5.5"/><circle class="glint" cx="53" cy="52" r="2"/><circle class="glint" cx="75" cy="52" r="2"/><circle class="cheek" cx="43" cy="66" r="5.5"/><circle class="cheek" cx="81" cy="66" r="5.5"/><path class="ln smile" d="M54 70 q8 9 16 0"/></svg>
+    </div>
+    <div class="socials">
+      <a href="https://twitter.com/symanto_" aria-label="Twitter"><svg viewBox="0 0 16 16"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg></a>
+      <a href="https://www.linkedin.com/in/mirajsym/" aria-label="LinkedIn"><svg viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
+      <a href="https://github.com/mirajSYM02" aria-label="GitHub"><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+    </div>
+    <p class="copy">&copy; 2026 <strong>Miraj Ahmed</strong>. All rights reserved.</p>
+    <p class="mono-sign">built with html + css — 0 dependencies</p>
   </div>
+</footer>
 
-  <div id="kidPeek" aria-hidden="true">
-    <svg class="kid" viewBox="0 0 130 120">
-      <path class="ln shirt" d="M36 96 q26 -16 52 0 l0 20 l-52 0 z"/>
-      <circle class="ln skin" cx="62" cy="48" r="32"/>
-      <path class="ln hair" d="M32 42 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
-      <circle class="eye" cx="51" cy="48" r="5"/><circle class="eye" cx="73" cy="48" r="5"/>
-      <circle class="glint" cx="53" cy="46" r="1.8"/><circle class="glint" cx="75" cy="46" r="1.8"/>
-      <circle class="glint" cx="49" cy="50" r="1"/><circle class="glint" cx="71" cy="50" r="1"/>
-      <circle class="cheek" cx="43" cy="60" r="5"/><circle class="cheek" cx="81" cy="60" r="5"/>
-      <path class="ln smile" d="M54 62 q8 8 16 0"/>
-      <circle class="ln" cx="62" cy="56" r="1.2" style="fill:var(--ink);stroke:none"/>
-      <path class="ln skin" d="M28 90 q6 -8 14 -6 q3 6 -2 12 q-8 3 -12 -6z"/>
-      <path class="ln skin" d="M104 90 q-6 -8 -14 -6 q-3 6 2 12 q8 3 12 -6z"/>
-      <rect class="watch" x="91" y="93" width="10" height="6" rx="1.5" transform="rotate(-15 96 96)"/>
-    </svg>
-    <span class="kid-say" id="kidPeekSay">click me! I dare you 😏</span>
-  </div>
+<a href="#top" class="scroll-top" id="scrollTop" aria-label="Scroll to top">&uarr;</a>
 
-  <script src="assets/js/site.js"></script>
+<div id="imageModal" class="image-modal" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="close" aria-label="Close preview">&times;</button>
+  <img id="modalImg" alt="">
+  <div class="caption" id="modalCaption"></div>
+</div>
 
+<div id="kidPeek" aria-hidden="true">
+  <svg class="kid" viewBox="0 0 130 120">
+    <path class="ln shirt" d="M36 96 q26 -16 52 0 l0 20 l-52 0 z"/>
+    <circle class="ln skin" cx="62" cy="48" r="32"/>
+    <path class="ln hair" d="M32 42 q-3 -26 20 -34 q-7 7 -4 14 q10 -14 26 -12 q-6 6 -3 12 q12 -4 18 8 q6 10 2 20 q-8 -14 -22 -16 q5 7 2 12 q-10 -14 -24 -10 q6 6 4 13 q-10 -8 -20 -2 q-1 0 -2 -3z"/>
+    <circle class="eye" cx="51" cy="48" r="5"/><circle class="eye" cx="73" cy="48" r="5"/>
+    <circle class="glint" cx="53" cy="46" r="1.8"/><circle class="glint" cx="75" cy="46" r="1.8"/>
+    <circle class="cheek" cx="43" cy="60" r="5"/><circle class="cheek" cx="81" cy="60" r="5"/>
+    <path class="ln smile" d="M54 62 q8 8 16 0"/>
+    <path class="ln skin" d="M28 90 q6 -8 14 -6 q3 6 -2 12 q-8 3 -12 -6z"/>
+    <path class="ln skin" d="M104 90 q-6 -8 -14 -6 q-3 6 2 12 q8 3 12 -6z"/>
+    <rect class="watch" x="91" y="93" width="10" height="6" rx="1.5" transform="rotate(-15 96 96)"/>
+  </svg>
+  <span class="kid-say" id="kidPeekSay">click me! I dare you &#128527;</span>
+</div>
+
+<script src="assets/js/site.js"></script>
 </body>
-
 </html>
