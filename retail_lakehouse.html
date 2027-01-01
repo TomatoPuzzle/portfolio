@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retail Lakehouse with Fabric and dbt | Miraj Ahmed</title>
+<meta name="description" content="Case study: a Microsoft Fabric lakehouse with tested dbt models, payment reconciliation and a secured Power BI semantic model.">
+<meta name="keywords" content="Microsoft Fabric, dbt, Power BI, Data Engineering, SQL">
+<link href="img/M.webp" rel="icon">
+<link href="img/favicon.webp" rel="apple-touch-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="assets/css/home.css" rel="stylesheet">
+<link href="assets/css/case.css" rel="stylesheet">
+<script>
+(function () {
+  var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a href="index.html" class="logo">Miraj<span>.</span></a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html#about">About</a><a href="index.html#resume">Resume</a><a href="index.html#certs">Certifications</a><a href="index.html#work">Projects</a><a href="index.html#contact">Contact</a>
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode"><span class="icon-moon">&#9789;</span><span class="icon-sun">&#9728;</span></button>
+  </nav>
+</div></header>
+<main id="top">
+<div class="page-head"><div class="wrap">
+  <p class="data-label">case study</p>
+  <h1>Retail Lakehouse with Fabric and dbt</h1>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="index.html#work">Projects</a><span class="sep">/</span><span>Retail Lakehouse</span></nav>
+</div></div>
+<section class="case"><div class="wrap"><div class="row gy-4">
+<div class="col-lg-4 order-lg-2 reveal"><div class="portfolio-info">
+  <h3>Project Information</h3>
+  <ul>
+    <li><strong>Category</strong>: Data Engineering / Analytics Engineering</li>
+    <li><strong>Source</strong>: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener">Olist, Kaggle</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>)</li>
+    <li><strong>Tech Stack</strong>: Microsoft Fabric, dbt, T-SQL, Python, DAX, Power BI</li>
+    <li><strong>Methodology</strong>: Medallion layers, star schema, data tests, reconciliation</li>
+    <li><strong>Code</strong>: <a class="btn-visit" href="https://github.com/TomatoPuzzle/olist-fabric-lakehouse" target="_blank" rel="noopener">View on GitHub</a></li>
+    <li><strong>Data dictionary</strong>: <a href="https://github.com/TomatoPuzzle/olist-fabric-lakehouse/blob/main/data_dictionary.md" target="_blank" rel="noopener">Read it</a></li>
+  </ul>
+</div></div>
+<div class="col-lg-8 order-lg-1 reveal"><div class="portfolio-description">
+<h2>From raw files to numbers you can trust</h2>
+<p>An online marketplace keeps orders, items, payments, customers and products in separate files. This project turns about <strong>99,000 orders</strong> into tested, documented and secured tables that a business can report on.</p>
+<h3>Architecture</h3>
+<ol style="display:flex;flex-wrap:wrap;gap:10px;padding-left:0;list-style-position:inside"><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">CSV files</li><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">Pipeline runs Python notebook</li><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">Lakehouse (Bronze)</li><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">dbt on Warehouse (Silver)</li><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">dbt star schema (Gold)</li><li style="border:1px solid currentColor;border-radius:10px;padding:8px 12px">Power BI semantic model</li></ol>
+<h3>Ingestion</h3>
+<p>A Data Factory pipeline runs a Python notebook that downloads eight CSV files into a Lakehouse and loads them as Bronze tables, keeping the raw values unchanged.</p>
+<h3>Transformation with dbt</h3>
+<p><strong>Silver</strong> models set proper data types and translate product categories to English. <strong>Gold</strong> models form a star schema: a sales fact table with customer, product and date dimensions. dbt sources and refs give a full lineage graph.</p>
+<figure class="my-4"><img src="img/portfolio/retail_lineage.png" alt="dbt lineage" loading="lazy" style="width:100%;border-radius:12px" onerror="this.closest('figure').remove()"><figcaption class="text-muted small">dbt lineage</figcaption></figure>
+<h3>Data quality</h3>
+<p>dbt tests check uniqueness, missing values, allowed values and relationships between tables. A custom test confirms that building the fact table neither loses nor duplicates rows.</p>
+<h3>Do payments match orders?</h3>
+<p>For each order, I compared item prices plus freight with the total paid, allowing a gap of R$0.01.</p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Result</th><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Orders</th><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Share</th></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Matched</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">98,362</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">98.9%</td></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">No items</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">775</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">0.8%</td></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Mismatch</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">303</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">0.3%</td></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">No payment</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">1</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">under 0.01%</td></tr></table></div>
+<p class="mt-3">767 of the 775 orders without items were unavailable or canceled. Of the mismatches, 264 paid more than the order value and 39 paid less.</p>
+<p><strong>94.3%</strong> of overpaid orders used instalments, against <strong>51.4%</strong> of matched orders. Instalment interest is a likely explanation, but not a proven one, because the data has no interest field. The cause of the underpayments is unknown.</p>
+<h3>Semantic model and security</h3>
+<p>The Power BI model defines revenue, order count and average order value once. Revenue uses item prices without freight and leaves out canceled and unavailable orders. A row-level security role limits a São Paulo manager to São Paulo customers.</p>
+<figure class="my-4"><img src="img/portfolio/retail_star.png" alt="Star schema" loading="lazy" style="width:100%;border-radius:12px" onerror="this.closest('figure').remove()"><figcaption class="text-muted small">Star schema</figcaption></figure>
+<figure class="my-4"><img src="img/portfolio/retail_rls_all.png" alt="Revenue for all states" loading="lazy" style="width:100%;border-radius:12px" onerror="this.closest('figure').remove()"><figcaption class="text-muted small">Revenue for all states</figcaption></figure>
+<figure class="my-4"><img src="img/portfolio/retail_rls_sp.png" alt="The same table under the São Paulo role" loading="lazy" style="width:100%;border-radius:12px" onerror="this.closest('figure').remove()"><figcaption class="text-muted small">The same table under the São Paulo role</figcaption></figure>
+<h3>Problems solved</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Problem</th><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Fix</th></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">The pipeline copy activity was refused access to the source URL</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Moved the download into a notebook that the pipeline runs</td></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Testing the security role failed under single sign-on</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Switched the model to a fixed identity connection</td></tr><tr><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">The organisation had Git integration disabled</td><td style="text-align:left;padding:8px;border-bottom:1px solid rgba(128,128,128,.35);vertical-align:top">Versioned the code in GitHub manually</td></tr></table></div>
+<h3>Limitations and next steps</h3>
+<p>There is no automated CI/CD. The pipeline runs ingestion only, and dbt is run from its own job. Reviews and sellers are loaded but not yet modelled.</p>
+</div></div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <p><a href="https://www.linkedin.com/in/mirajsym/">LinkedIn</a> &nbsp; <a href="https://github.com/mirajSYM02">GitHub</a> &nbsp; <a href="https://twitter.com/symanto_">Twitter</a></p>
+  <p>&copy; 2026 <strong>Miraj Ahmed</strong>. All Rights Reserved</p>
+  <p class="mono-sign">built with html + css - 0 dependencies</p>
+</div></footer>
+<a href="#top" class="scroll-top" id="scrollTop" aria-label="Scroll to top">&uarr;</a>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
